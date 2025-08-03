@@ -1,0 +1,28 @@
+name: Starlightcore
+version: '1.0-SNAPSHOT'
+main: com.kjh9211.starlightcore.Starlightcore
+api-version: '1.21'
+author: kjh9211
+depend: [ Vault, LuckPerms ]
+description: Starlight Server Core Plugin
+commands:
+  menu:
+    description: 메인 메뉴를 엽니다.
+  adminmenu:
+    description: 관리자 메뉴를 엽니다.
+    permission: starlight.admin
+  rank:
+    description: 랭크 관리 GUI를 엽니다.
+    permission: starlight.admin
+  keepcmd:
+    description: 인벤토리/경험치 보호를 구매합니다.
+  testtitle:
+    description: 테스트용 액션바를 보냅니다.
+    permission: starlight.admin
+  rankall:
+    description: 모든 유저에게 네더라이트 랭크를 1달간 지급합니다.
+    permission: starlight.admin
+permissions:
+  starlight.admin:
+    description: Starlightcore 플러그인의 관리자 권한입니다.
+    default: op
